@@ -4,7 +4,7 @@ from datetime import datetime
 
 # 1. 페이지 설정
 st.set_page_config(page_title="SafeTech AI 가이드", page_icon="🛡️")
-st.title("🛡️ 기술실 안전 교육 AI 가이드")
+st.title("🛡️ 기술실 안전 교육 사이트")
 
 # 2. 실습 로그 저장을 위한 세션 상태 초기화
 if 'log_data' not in st.session_state:
